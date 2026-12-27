@@ -1,0 +1,1 @@
+f=require('fs'),({MAKEFUN_INPUT_DIR:i='/input',MAKEFUN_OUTPUT_DIR:o='/output'}=process.env),d='/'+f.readdirSync(i),b=f.readFileSync(i+d);for(x of b.keys())if((b[x]|32)>96&&(b[x]|32)<123)b[x]^=32;f.writeFileSync(o+d.slice(0,-2)+'out',b)
